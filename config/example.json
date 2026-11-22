@@ -1,0 +1,7 @@
+{
+  "keyword": "AI Agents",
+  "seeds": ["https://www.toolify.ai/", "https://www.futurepedia.io/"],
+  "approved_hosts": {},
+  "delay_seconds": 3,
+  "max_requests": 40
+}

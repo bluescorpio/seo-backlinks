@@ -1,0 +1,81 @@
+name: Backlink discovery
+on:
+  schedule:
+    - cron: '20 3 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: backlink-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -v
+      - name: Restore latest successful database
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          mkdir -p .runtime
+          run_id=$(gh run list --workflow discovery.yml --branch "$GITHUB_REF_NAME" --status success --json databaseId --limit 1 --jq '.[0].databaseId // empty')
+          if [ -n "$run_id" ]; then
+            gh run download "$run_id" --name discovery-state --dir .runtime
+          fi
+      - name: Load configuration
+        env:
+          DISCOVERY_CONFIG: ${{ vars.DISCOVERY_CONFIG }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          value = os.environ.get('DISCOVERY_CONFIG')
+          config = json.loads(value) if value else json.loads(Path('config/example.json').read_text())
+          Path('config/local.json').write_text(json.dumps(config))
+          PY
+      - name: Discover competitors
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          cfg = json.loads(Path('config/local.json').read_text())
+          subprocess.run(['python','main.py','discover','--keyword',cfg.get('keyword','')],check=True)
+          PY
+      - name: Import supplied Ahrefs exports
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          for path in sorted(Path('imports').glob('*.csv')):
+              subprocess.run(['python','main.py','import','--provider','ahrefs','--file',str(path)],check=True)
+          PY
+      - name: Analyze and export candidates
+        run: |
+          python main.py analyze
+          python main.py export --format csv --output .runtime/candidates.csv
+          python main.py export --format json --output .runtime/candidates.json
+          python main.py export --format markdown --output .runtime/candidates.md
+          cat .runtime/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Preserve database
+        uses: actions/upload-artifact@v4
+        with:
+          name: discovery-state
+          path: .runtime/discovery.sqlite3
+          retention-days: 90
+      - name: Publish review reports as artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidate-review-reports
+          path: |
+            .runtime/report.*
+            .runtime/candidates.*
+          retention-days: 90

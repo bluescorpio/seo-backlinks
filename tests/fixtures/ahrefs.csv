@@ -1,0 +1,4 @@
+Referring page URL,Target URL,Domain rating,Link type
+https://www.directory.example/tools,https://agent-one.example/,42,nofollow
+https://directory.example/tools,https://agent-one.example/,42,nofollow
+https://directory.example/tools,https://agent-two.example/,42,dofollow

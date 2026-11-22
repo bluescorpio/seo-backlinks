@@ -35,3 +35,9 @@ Check relevance, submission rules, fees, and link attributes before using a reso
 欢迎通过 Issue 或 Pull Request 补充资源、更新提交入口或反馈失效链接。请提供名称、准确 URL，以及实际验证过的信息；收费情况和验证日期等字段将在核实后逐步补充。
 
 Open an issue or pull request to suggest a resource, update a submission URL, or report a broken link. Include the name, exact URL, and information you have actually verified. Categories, fees, and verification dates can be added as resources are checked.
+
+## 自动化发现系统 / Discovery automation
+
+新增 Python + SQLite 候选审核流程，保留现有资源清单。支持 Ahrefs CSV 导入、公开页面分类与评分、来源去重、CSV/JSON/Markdown 导出及 GitHub Actions 定时报告。所有新候选为 **Pending Review**，不会自动注册、提交或加入正式目录。
+
+完整配置、命令、评分规则和运行限制见 [自动化运行说明](docs/DISCOVERY.md)，交付范围见 [开发报告](docs/DEVELOPMENT_REPORT.md)。Python 3.11+，无需额外依赖。
