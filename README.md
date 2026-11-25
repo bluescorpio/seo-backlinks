@@ -1,5 +1,9 @@
 # SEO Backlinks
 
+> 📡 **持续获取增长资源：[订阅 Telegram「独立站增长雷达」](https://t.me/IndieGrowthRadar)**
+> 获取免费外链与推广资源更新、SEO/GEO 实战技巧、免费工具及独立站商业案例。
+> Subscribe to [Indie Growth Radar on Telegram](https://t.me/IndieGrowthRadar) for ongoing backlink resources, SEO/GEO tips, free tools, and indie business insights.
+
 一个公开整理的 SEO 外链资源库，帮助独立开发者和出海站长找到适合自己网站的提交与收录渠道。
 
 A curated list of SEO backlink opportunities for indie developers and site owners looking for places to submit and showcase their websites.
