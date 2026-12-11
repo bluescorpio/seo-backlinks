@@ -229,6 +229,7 @@
 | cineread.com | <https://cineread.com/> |
 | cinescopia.com | <https://cinescopia.com/> |
 | Cipinet | <https://www.cipinet.com/> |
+| codetrendy.com | <https://codetrendy.com/> |
 | colourfulkeys.ie | <https://colourfulkeys.ie/> |
 | commplify.ai | <https://commplify.ai/> |
 | composecreate.com | <https://composecreate.com/> |
