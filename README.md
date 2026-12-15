@@ -39,3 +39,4 @@ Check relevance, submission rules, fees, and link attributes before using a reso
 欢迎通过 Issue 或 Pull Request 补充资源、更新提交入口或反馈失效链接。请提供名称、准确 URL，以及实际验证过的信息；收费情况和验证日期等字段将在核实后逐步补充。
 
 Open an issue or pull request to suggest a resource, update a submission URL, or report a broken link. Include the name, exact URL, and information you have actually verified. Categories, fees, and verification dates can be added as resources are checked.
+已验证外链平台（待合并 PR 中）见 [verified/](verified/)；与下方未验证收集清单分开。
