@@ -5,8 +5,8 @@
     "verified_unique_platforms": 666,
     "live": 55,
     "submitted_pending": 611,
-    "already_in_repo": 0,
-    "net_new_vs_repo": 666
+    "already_in_repo": 393,
+    "net_new_vs_repo": 273
   },
   "platforms": [
     {
@@ -21,7 +21,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "agentlaunch.tools",
@@ -49,7 +49,7 @@
       "public_evidence_url": "",
       "measured_rel": "noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used; public listing URL omitted because it contains a product path",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aguilar-productions.com",
@@ -63,7 +63,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aiagentsinfo.com",
@@ -91,7 +91,7 @@
       "public_evidence_url": "",
       "measured_rel": "noopener noreferrer nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ainavdir.com",
@@ -105,7 +105,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aisearcher.net",
@@ -133,7 +133,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolscapital.com",
@@ -147,7 +147,7 @@
       "public_evidence_url": "",
       "measured_rel": "noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolsfree.today",
@@ -161,7 +161,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "arranbans.com",
@@ -175,7 +175,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "azn8.com",
@@ -203,7 +203,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blackgreendirectory.com",
@@ -217,7 +217,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "botpages.net",
@@ -245,7 +245,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "chipjourney.com",
@@ -259,7 +259,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "dailycoversong.blogspot.com",
@@ -273,7 +273,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "data-flair.training",
@@ -301,7 +301,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "develif.com",
@@ -329,7 +329,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "exampledir.com",
@@ -343,7 +343,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "freestartuplisting.org",
@@ -371,7 +371,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "getprojectradar.com",
@@ -399,7 +399,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "guitarsophist.com",
@@ -413,7 +413,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "herramientasia.ai",
@@ -441,7 +441,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "hotlinks.biz",
@@ -455,7 +455,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "huludirectory.com",
@@ -469,7 +469,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "huntscreens.com",
@@ -483,7 +483,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "isegoria.net",
@@ -511,7 +511,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow noopener (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used; public listing URL omitted because it contains a product path",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "junkstartups.com",
@@ -525,7 +525,7 @@
       "public_evidence_url": "",
       "measured_rel": "noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "kylegilman.net",
@@ -567,7 +567,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "lemon-directory.com",
@@ -581,7 +581,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "meweblink.com",
@@ -595,7 +595,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "prkatalog.info",
@@ -609,7 +609,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "realrank.lol",
@@ -637,7 +637,7 @@
       "public_evidence_url": "https://syncedreview.com/2020/06/04/deepfacedrawing-generates-photorealistic-portraits-from-freehand-sketches/comment-page-3/",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "targetlink.biz",
@@ -651,7 +651,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thethriftycouple.com",
@@ -679,7 +679,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "public listing verified; listing URL omitted because it contains a product path; rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "viralgo.lol",
@@ -707,7 +707,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "websitehunt.co",
@@ -735,7 +735,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "yesaas.com",
@@ -763,7 +763,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "zivkovic.xyz",
@@ -791,7 +791,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "3boysandadog.com",
@@ -805,7 +805,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "5000.news",
@@ -833,7 +833,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aakashaitech.com",
@@ -847,7 +847,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ababtools.com",
@@ -875,7 +875,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aboutchina.info",
@@ -889,7 +889,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "acemultimediatech.com.my",
@@ -903,7 +903,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "activesearchresults.com",
@@ -917,7 +917,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "addirectory.org",
@@ -931,7 +931,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "admyurl.com",
@@ -945,7 +945,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "advanced-innovation.io",
@@ -959,7 +959,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "advancedmycotech.com",
@@ -973,7 +973,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "advancedseodirectory.com",
@@ -987,7 +987,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "afunnydir.com",
@@ -1001,7 +1001,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "agenticmarketingpro.com",
@@ -1015,7 +1015,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ai-appreview.com",
@@ -1057,7 +1057,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ai.dreamthere.cn",
@@ -1085,7 +1085,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aiartimind.com",
@@ -1099,7 +1099,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aibloggenerators.com",
@@ -1127,7 +1127,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aichronicler.com",
@@ -1141,7 +1141,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aicompare.to",
@@ -1155,7 +1155,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aiforeverytask.com",
@@ -1197,7 +1197,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aigenerator.tools",
@@ -1211,7 +1211,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aiinfinity-meetpatel.notion.site",
@@ -1225,7 +1225,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aimarketly.com",
@@ -1239,7 +1239,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aimiracle.ai",
@@ -1253,7 +1253,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aiqnahub.com",
@@ -1267,7 +1267,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "airyzing.com",
@@ -1295,7 +1295,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aisuggests.ai",
@@ -1309,7 +1309,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aisuperpower.cc",
@@ -1323,7 +1323,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitechtrack.com",
@@ -1365,7 +1365,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolfor.org",
@@ -1393,7 +1393,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolpodium.com",
@@ -1421,7 +1421,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolsbarn.com",
@@ -1435,7 +1435,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolsclub.com",
@@ -1463,7 +1463,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolsdirectory.site",
@@ -1505,7 +1505,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolsmagic.com",
@@ -1519,7 +1519,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolsmarketer.com",
@@ -1547,7 +1547,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolsup.com",
@@ -1561,7 +1561,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitoolsxplorer.in",
@@ -1575,7 +1575,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitooltrail.com",
@@ -1589,7 +1589,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitophub.com",
@@ -1617,7 +1617,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitrally.com",
@@ -1631,7 +1631,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aitrendblend.com",
@@ -1645,7 +1645,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aivineet.com",
@@ -1659,7 +1659,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aixplore.in",
@@ -1673,7 +1673,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "albomadventures.com",
@@ -1701,7 +1701,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "alivelink.org",
@@ -1715,7 +1715,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "alivelinks.org",
@@ -1729,7 +1729,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "alternatives.tools",
@@ -1743,7 +1743,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "amazingwildart.com",
@@ -1771,7 +1771,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "androidponsel.com",
@@ -1799,7 +1799,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "anupsagar.com",
@@ -1841,7 +1841,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "appinquirer.com",
@@ -1883,7 +1883,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "arabmarkettrends.com",
@@ -1897,7 +1897,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "artpromptsgenerator.org",
@@ -1911,7 +1911,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "artwolfe.com",
@@ -1939,7 +1939,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "aspengrovestudios.com",
@@ -1953,7 +1953,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "asweatlife.com",
@@ -1967,7 +1967,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ateispatrimoine.com",
@@ -1995,7 +1995,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "australiantales.com",
@@ -2051,7 +2051,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "bank.nl",
@@ -2093,7 +2093,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "benjielayug.com",
@@ -2121,7 +2121,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "bestvideodownloader.net",
@@ -2135,7 +2135,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "bestwebdesigntools.com",
@@ -2177,7 +2177,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blackandbluedirectory.com",
@@ -2191,7 +2191,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blackcitadelrpg.com",
@@ -2205,7 +2205,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.2createawebsite.com",
@@ -2219,7 +2219,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.52north.org",
@@ -2233,7 +2233,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.bmtmicro.com",
@@ -2247,7 +2247,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.craigjoneswildlifephotography.co.uk",
@@ -2275,7 +2275,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.evolvedigital.ai",
@@ -2289,7 +2289,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.flowrust.com",
@@ -2303,7 +2303,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.flowworks.tech",
@@ -2317,7 +2317,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.goaffpro.com",
@@ -2331,7 +2331,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.hellomemoney.com",
@@ -2345,7 +2345,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.invidiatrade.com",
@@ -2373,7 +2373,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.kasson.com",
@@ -2401,7 +2401,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.matajapan.com",
@@ -2415,7 +2415,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.oppedahl.com",
@@ -2443,7 +2443,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blog.roberthallam.org",
@@ -2471,7 +2471,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "bloggersideas.com",
@@ -2485,7 +2485,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "blogtpoint.com",
@@ -2499,7 +2499,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "bookishprintables.com",
@@ -2513,7 +2513,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "bookwormmuse.wordpress.com",
@@ -2527,7 +2527,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "botai.uno",
@@ -2541,7 +2541,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "boxcongnghe.com",
@@ -2555,7 +2555,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "bridgetomandarin.com",
@@ -2569,7 +2569,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "briefia.fr",
@@ -2583,7 +2583,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "brownedgedirectory.com",
@@ -2597,7 +2597,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "buddyhawkins-photography.com",
@@ -2611,7 +2611,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "bytebenz.com",
@@ -2667,7 +2667,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "cedrictelstine.com",
@@ -2695,7 +2695,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "charleneizere.com",
@@ -2709,7 +2709,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "cheapestdestinationsblog.com",
@@ -2723,7 +2723,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "chengdu-expat.com",
@@ -2737,7 +2737,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "chessheritage.com",
@@ -2751,7 +2751,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "china-trip.org",
@@ -2765,7 +2765,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "chinasocialmedia.net",
@@ -2779,7 +2779,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "chinavigators.com",
@@ -2793,7 +2793,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "chinesetouristagency.com",
@@ -2807,7 +2807,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "cidadaniasemfronteiras.com",
@@ -2835,7 +2835,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "clicktostartup.com",
@@ -2905,7 +2905,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "content-and-marketing.com",
@@ -2961,7 +2961,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "creatordir-tools.vercel.app",
@@ -2989,7 +2989,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "crewscontrol.com",
@@ -3003,7 +3003,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "cryptosens.pro",
@@ -3059,7 +3059,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "curiousexpeditions.org",
@@ -3087,7 +3087,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "dailydle.games",
@@ -3115,7 +3115,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "datanext.asia",
@@ -3143,7 +3143,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "daytoday.ai",
@@ -3157,7 +3157,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "dayzora.com",
@@ -3171,7 +3171,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "deathdoom.com",
@@ -3199,7 +3199,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "deekoyaai.in",
@@ -3227,7 +3227,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "digidiamo.com",
@@ -3241,7 +3241,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "digitalhelp.uno",
@@ -3255,7 +3255,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "digitalmediacookbook.com",
@@ -3283,7 +3283,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "directory-free.com",
@@ -3297,7 +3297,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "directory.ldmstudio.com",
@@ -3311,7 +3311,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "directory6.org",
@@ -3325,7 +3325,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "directorycritic.info",
@@ -3339,7 +3339,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "dispatchtimes.com",
@@ -3353,7 +3353,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "dizila.com",
@@ -3367,7 +3367,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "dl-sounds.com",
@@ -3381,7 +3381,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "doctoolkit.in",
@@ -3437,7 +3437,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "easydata.io.vn",
@@ -3451,7 +3451,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "eatspeakthink.com",
@@ -3479,7 +3479,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "eltacrew.com",
@@ -3507,7 +3507,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "entireweb.com",
@@ -3521,7 +3521,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "epictools.dev",
@@ -3549,7 +3549,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "evelynwaugh.com.ua",
@@ -3563,7 +3563,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "everythingmom.com",
@@ -3577,7 +3577,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "excitedirectory.com",
@@ -3591,7 +3591,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "expansiondirectory.com",
@@ -3605,7 +3605,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "fat64.net",
@@ -3619,7 +3619,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "favbookshelf.com",
@@ -3633,7 +3633,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "feelgoodfrench.com",
@@ -3675,7 +3675,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "findtools.ai",
@@ -3703,7 +3703,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "finestel.com",
@@ -3745,7 +3745,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "finwallethub.com",
@@ -3773,7 +3773,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "fitnesslivingmagazine.com",
@@ -3829,7 +3829,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "forwardfuture.com",
@@ -3843,7 +3843,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "fpschampion.com",
@@ -3857,7 +3857,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "freelearninggame.com",
@@ -3913,7 +3913,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "fruity-directory.com",
@@ -3927,7 +3927,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "fullsuitcase.com",
@@ -3969,7 +3969,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "fxpedia360.com",
@@ -3997,7 +3997,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "gallery-k.co.uk",
@@ -4039,7 +4039,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "gaming.technosports.co.in",
@@ -4067,7 +4067,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "gateonai.com",
@@ -4081,7 +4081,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "gaysthattravel.com",
@@ -4109,7 +4109,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "gbtimes.com",
@@ -4123,7 +4123,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "gearank.com",
@@ -4165,7 +4165,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "germanysupport.de",
@@ -4179,7 +4179,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "get-seen.live",
@@ -4207,7 +4207,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "getfivebucks.com",
@@ -4235,7 +4235,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "gloryandbrand.com",
@@ -4277,7 +4277,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "graphically.io",
@@ -4291,7 +4291,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "greenydirectory.com",
@@ -4305,7 +4305,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "groovy-directory.com",
@@ -4319,7 +4319,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "grow.cheap",
@@ -4333,7 +4333,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "growviews.com",
@@ -4347,7 +4347,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "guestpostblogging.com",
@@ -4361,7 +4361,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "guitarlobby.com",
@@ -4375,7 +4375,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "happytimewishes.com",
@@ -4389,7 +4389,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "harbourfronts.com",
@@ -4459,7 +4459,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "hellomemoney.com",
@@ -4473,7 +4473,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "herbertlui.net",
@@ -4501,7 +4501,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "hgchambers.com",
@@ -4515,7 +4515,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "hhlink.com",
@@ -4557,7 +4557,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "hitchhive.app",
@@ -4571,7 +4571,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "hoangphong.net",
@@ -4585,7 +4585,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "homestudioexpert.com",
@@ -4599,7 +4599,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "hustleguide.co.ke",
@@ -4613,7 +4613,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "hustlermoneyblog.com",
@@ -4627,7 +4627,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "iamkhanphd.com",
@@ -4711,7 +4711,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ieagle.com",
@@ -4739,7 +4739,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ilmilog.com",
@@ -4753,7 +4753,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "imagepromptvault.com",
@@ -4795,7 +4795,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "in5stepstutorials.com",
@@ -4809,7 +4809,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "independentteacheracademy.com",
@@ -4823,7 +4823,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "indiehacker.tools",
@@ -4851,7 +4851,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "info-listings.com",
@@ -4865,7 +4865,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "informationcrawler.com",
@@ -4879,7 +4879,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "inglenooklit.com",
@@ -4893,7 +4893,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "inglespodcast.com",
@@ -4921,7 +4921,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "intelligencefor.me",
@@ -4949,7 +4949,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "intelligenttools.co",
@@ -4963,7 +4963,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ioshacker.com",
@@ -5005,7 +5005,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "itgeared.com",
@@ -5019,7 +5019,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "jalalelaji.com",
@@ -5047,7 +5047,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "jeetro.com",
@@ -5061,7 +5061,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "jeffchapmanbooks.com",
@@ -5075,7 +5075,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "jerz.setonhill.edu",
@@ -5117,7 +5117,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "jp.ambcrypto.com",
@@ -5159,7 +5159,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "justpickai.com",
@@ -5187,7 +5187,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "keeltools.com",
@@ -5257,7 +5257,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "launchingnext.com",
@@ -5271,7 +5271,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "launchpedia.co",
@@ -5327,7 +5327,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "lbbai.com",
@@ -5383,7 +5383,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "life.theaicats.com",
@@ -5397,7 +5397,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "lifeandlamas.com",
@@ -5411,7 +5411,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "likeearn.com",
@@ -5425,7 +5425,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "lillieammann.com",
@@ -5439,7 +5439,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "linkdirectorylistings.org",
@@ -5453,7 +5453,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "linkwith.us",
@@ -5467,7 +5467,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "listedai.co",
@@ -5481,7 +5481,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "liteworker.ai",
@@ -5509,7 +5509,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "loadedlandscapes.com",
@@ -5565,7 +5565,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "mariansauter.de",
@@ -5579,7 +5579,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "marsja.se",
@@ -5663,7 +5663,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "michaelbrig.com",
@@ -5677,7 +5677,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "midavantmom.com",
@@ -5691,7 +5691,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "midnightmusic.com",
@@ -5719,7 +5719,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "minimal.gallery",
@@ -5775,7 +5775,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "modernnewsmedia.com",
@@ -5817,7 +5817,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "moneyhop.co",
@@ -5831,7 +5831,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "montyandme.com.au",
@@ -5845,7 +5845,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "morningsideparishchurch.org.uk",
@@ -5901,7 +5901,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "musicianstack.com",
@@ -5929,7 +5929,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "my-symbian.com",
@@ -5943,7 +5943,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "my9ai.com",
@@ -5957,7 +5957,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "myaiexp.com",
@@ -5985,7 +5985,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "mydesigns.io",
@@ -5999,7 +5999,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "mymypanda.com",
@@ -6013,7 +6013,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "nadiahalfway.com",
@@ -6041,7 +6041,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "navtools.ai",
@@ -6083,7 +6083,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "neuronfeed.com",
@@ -6111,7 +6111,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "nextpedia.io",
@@ -6125,7 +6125,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "nimtools.com",
@@ -6139,7 +6139,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "nitrix-reloaded.com",
@@ -6181,7 +6181,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "nologin.tools",
@@ -6195,7 +6195,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "nomadicnotes.com",
@@ -6223,7 +6223,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "nomadzen.org",
@@ -6237,7 +6237,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "norwich-news.co.uk",
@@ -6265,7 +6265,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "omnitools.ai",
@@ -6279,7 +6279,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "once.tools",
@@ -6321,7 +6321,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "orbitlist.io",
@@ -6349,7 +6349,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "osxdaily.com",
@@ -6363,7 +6363,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "otechworld.com",
@@ -6405,7 +6405,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "phandroid.com",
@@ -6419,7 +6419,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "photonaturalist.com",
@@ -6447,7 +6447,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "portugalexpathub.com",
@@ -6489,7 +6489,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "programmingempire.com",
@@ -6503,7 +6503,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "prolinkdirectory.com",
@@ -6517,7 +6517,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "promoteproject.com",
@@ -6531,7 +6531,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "prompthive.pages.dev",
@@ -6587,7 +6587,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "pz-ai.com",
@@ -6629,7 +6629,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "quizexpo.com",
@@ -6685,7 +6685,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ravensdiary.com",
@@ -6699,7 +6699,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "razarants.com",
@@ -6713,7 +6713,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "reddit-directory.com",
@@ -6727,7 +6727,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "reelsmedia.co.uk",
@@ -6741,7 +6741,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "reviewai.net",
@@ -6755,7 +6755,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "reviewnexa.com",
@@ -6769,7 +6769,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "reviews.tn",
@@ -6811,7 +6811,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "rg2b.com",
@@ -6825,7 +6825,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "riseuplabs.com",
@@ -6839,7 +6839,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "riyabhorkar.com",
@@ -6853,7 +6853,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "riyalghar.com",
@@ -6881,7 +6881,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "rspeditz.in",
@@ -6923,7 +6923,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "saasolution.io",
@@ -6951,7 +6951,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "sageandsilky.com",
@@ -6993,7 +6993,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "secretthoughts.opengatesmedia.com",
@@ -7007,7 +7007,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "seekme.ai",
@@ -7035,7 +7035,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "seoagencychina.com",
@@ -7049,7 +7049,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "seotechguru.co.uk",
@@ -7063,7 +7063,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "sepaforcorporates.com",
@@ -7077,7 +7077,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "seriesousbookreviews.com",
@@ -7091,7 +7091,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "shinyvisa.com",
@@ -7105,7 +7105,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "shopperreward.com",
@@ -7147,7 +7147,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "sitesondisplay.com",
@@ -7161,7 +7161,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "snapremove.com",
@@ -7189,7 +7189,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "socialthink.io",
@@ -7203,7 +7203,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "socsignal.com",
@@ -7217,7 +7217,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "somuch.com",
@@ -7231,7 +7231,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "soulaiwrites.com",
@@ -7245,7 +7245,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "southerncurlsandpearls.com",
@@ -7259,7 +7259,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "southprompts.com",
@@ -7301,7 +7301,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "srilankatravellife.com",
@@ -7357,7 +7357,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "startup88.com",
@@ -7385,7 +7385,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "startupbuffer.com",
@@ -7399,7 +7399,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "startupstash.com",
@@ -7413,7 +7413,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "stckfndr.com",
@@ -7427,7 +7427,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "stockgro.club",
@@ -7483,7 +7483,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "submissionwebdirectory.com",
@@ -7497,7 +7497,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "submit.biz",
@@ -7511,7 +7511,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "submitstartup.io",
@@ -7567,7 +7567,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "sureshspeaks.com",
@@ -7581,7 +7581,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tagshub.com",
@@ -7595,7 +7595,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "teamsteinblog.com",
@@ -7623,7 +7623,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "techbyadnan.com",
@@ -7637,7 +7637,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "techclient.com",
@@ -7651,7 +7651,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "techdee.com",
@@ -7693,7 +7693,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "techmediatoday.com",
@@ -7721,7 +7721,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "techreel.in",
@@ -7735,7 +7735,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "techwithmuchiri.com",
@@ -7763,7 +7763,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tekvu.in",
@@ -7833,7 +7833,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thecandidshoot.com",
@@ -7875,7 +7875,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thefocusedmethod.com",
@@ -7889,7 +7889,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thefreetoolsdirectory.com",
@@ -7903,7 +7903,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thegallivantgeek.com",
@@ -7931,7 +7931,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thegreatbookwyrm.home.blog",
@@ -7945,7 +7945,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thehappychickencoop.com",
@@ -7973,7 +7973,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thelinkssys.com",
@@ -7987,7 +7987,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thenextai.com",
@@ -8001,7 +8001,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thequilltolive.com",
@@ -8015,7 +8015,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "therankbench.com",
@@ -8029,7 +8029,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thesoulofseoul.net",
@@ -8071,7 +8071,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "thetooldirectory.com",
@@ -8127,7 +8127,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "theunitimes.com",
@@ -8155,7 +8155,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "threatcop.com",
@@ -8197,7 +8197,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tinylaunch.com",
@@ -8211,7 +8211,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tipseason.com",
@@ -8239,7 +8239,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "toddtroostcogpsych.wordpress.com",
@@ -8253,7 +8253,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tony.helgens.net",
@@ -8267,7 +8267,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "toolany.com",
@@ -8295,7 +8295,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "toolhunt.net",
@@ -8309,7 +8309,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tooliq.ai",
@@ -8337,7 +8337,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "toolomio.de",
@@ -8365,7 +8365,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "toolpromote.com",
@@ -8379,7 +8379,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tools-ai.online",
@@ -8393,7 +8393,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tools-hub.sweetai.work",
@@ -8435,7 +8435,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "toolscase.com",
@@ -8519,7 +8519,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "toolverto.com",
@@ -8533,7 +8533,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "toools.design",
@@ -8561,7 +8561,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "topsimilarsites.com",
@@ -8575,7 +8575,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "topstreamingreview.com",
@@ -8603,7 +8603,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tovren.com",
@@ -8617,7 +8617,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "trabajoypersonal.com",
@@ -8645,7 +8645,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tramitesinrollo.com",
@@ -8673,7 +8673,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "transines.com",
@@ -8701,7 +8701,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "travelofchina.com",
@@ -8715,7 +8715,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "travelswithelle.com",
@@ -8757,7 +8757,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "trueaitools.com",
@@ -8785,7 +8785,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "tryslicemedia.com",
@@ -8813,7 +8813,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "ukulelehunt.com",
@@ -8855,7 +8855,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "usamadeshmukh.com",
@@ -8883,7 +8883,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "useaiforx.com",
@@ -8911,7 +8911,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "vanetools.com",
@@ -8953,7 +8953,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "viblo.ai",
@@ -8967,7 +8967,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "videosavetools.com",
@@ -8995,7 +8995,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "villagepreservation.org",
@@ -9023,7 +9023,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "visatocampus.com",
@@ -9037,7 +9037,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "voiceovertip.com",
@@ -9065,7 +9065,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "webincomejournal.com",
@@ -9079,7 +9079,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "weblist.dev",
@@ -9093,7 +9093,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "webnewshd.com",
@@ -9107,7 +9107,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "websiterating.com",
@@ -9121,7 +9121,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "webuildyourblog.com",
@@ -9135,7 +9135,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "wechalet.cn",
@@ -9205,7 +9205,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "wingphoenix.com",
@@ -9219,7 +9219,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "wpcrows.com",
@@ -9233,7 +9233,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "xluxx.net",
@@ -9247,7 +9247,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "yaatd.com",
@@ -9261,7 +9261,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "yourdisney.asia",
@@ -9289,7 +9289,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     },
     {
       "platform_host": "zelitho.com",
@@ -9331,7 +9331,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "no"
+      "already_in_repo": "yes"
     }
   ]
 }
