@@ -11,84 +11,105 @@ aitoolscapital.com,aitoolscapital.com,directory,https://aitoolscapital.com/submi
 aitoolsfree.today,aitoolsfree.today,directory,,free_path_used,unknown,2026-12-09,live,,"nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",yes
 azn8.com,azn8.com,directory,,free_path_used_paid_upsell_declined,unknown,2026-12-08,live,,"(no nofollow; listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used; public listing URL omitted because it contains a product path",no
 blackgreendirectory.com,blackgreendirectory.com,directory,https://blackgreendirectory.com/submit.php,free_path_used,unknown,2026-12-03,live,,,live listing not public or rel not measured,yes
-botpages.net,botpages.net,directory,https://botpages.net/submit,free_path_used,unknown,2026-12-08,live,,"nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
+botpages.net,botpages.net,directory,https://botpages.net/submit,free_path_used,no_account,2026-12-18,live,,"nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
 canopystack.dev,canopystack.dev,directory,,free_path_used,unknown,2026-11-11,live,,,live listing not public or rel not measured,yes
 chipjourney.com,chipjourney.com,directory,https://chipjourney.com/directory/submit/,free_path_used,unknown,2026-12-08,live,,"nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",yes
-dev.to,Dev.to,profile,,free_path_used,unknown,2026-11-12,live,,,live listing not public or rel not measured,yes
-develif.com,develif.com,directory,https://develif.com/add,free_path_used_paid_upsell_declined,no_account,2026-12-08,live,,"noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used; public listing URL omitted because it contains a product path",no
-exactseek.com,Exact Seek,directory,,free_path_used,unknown,2026-11-10,live,,,live listing not public or rel not measured,yes
+dev.to,dev.to,profile,,free_path_used,unknown,2026-11-12,live,,,live listing not public or rel not measured,yes
+develif.com,develif.com,directory,https://develif.com/add,free_path_used_paid_upsell_declined,no_account,2026-12-18,live,,"noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used; public listing URL omitted because it contains a product path",no
+exactseek.com,exactseek.com,directory,,free_path_used,unknown,2026-11-10,live,,,live listing not public or rel not measured,yes
 exampledir.com,exampledir.com,directory,https://exampledir.com/submit,free_path_used,unknown,2026-10-30,live,,,live listing not public or rel not measured,yes
-freestartuplisting.org,freestartuplisting.org,directory,,free_path_used,no_account,2026-12-09,live,,"noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
+freestartuplisting.org,freestartuplisting.org,directory,,free_path_used,no_account,2026-12-17,live,,"noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
 fwebdirectory.com,fwebdirectory.com,directory,,free_path_used,unknown,2026-10-28,live,,,live listing not public or rel not measured,yes
 getprojectradar.com,getprojectradar.com,directory,https://getprojectradar.com/submit,free_path_used,unknown,2026-11-19,live,,,live listing not public or rel not measured,no
 herramientasia.ai,herramientasia.ai,directory,,free_path_used,unknown,2026-12-04,live,,"nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
 hotlinks.biz,hotlinks.biz,directory,https://www.hotlinks.biz/submit.php,free_path_used,unknown,2026-11-04,live,,,live listing not public or rel not measured,yes
 huludirectory.com,huludirectory.com,directory,https://huludirectory.com/submit,free_path_used_paid_upsell_declined,unknown,2026-12-01,live,,,live listing not public or rel not measured,yes
-huntscreens.com,HuntScreens,directory,https://huntscreens.com/submit/success?free=true&submission_id=0c93ea02-cfc9-4a69-ace0-abdde1c135f8,free_path_used,unknown,2026-11-13,live,,,live listing not public or rel not measured,yes
+huntscreens.com,huntscreens.com,directory,https://huntscreens.com/submit/success?free=true&submission_id=0c93ea02-cfc9-4a69-ace0-abdde1c135f8,free_path_used,unknown,2026-11-13,live,,,live listing not public or rel not measured,yes
 jayde.com,jayde.com,directory,https://www.jayde.com/submit.html,free_path_used,no_account,2026-12-02,live,,"nofollow noopener (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used; public listing URL omitted because it contains a product path",yes
 junkstartups.com,junkstartups.com,directory,,free_path_used,unknown,2026-12-08,live,,"noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",yes
+launch.globaltoolsbox.online,launch.globaltoolsbox.online,directory,,free_path_used,unknown,2026-12-17,live,,"nofollow noopener noreferrer (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
 lemon-directory.com,lemon-directory.com,directory,https://lemon-directory.com/submit.php,free_path_used_paid_upsell_declined,unknown,2026-12-04,live,,,live listing not public or rel not measured,yes
-meweblink.com,meweblink.com,directory,https://meweblink.com/submit/,free_path_used_paid_upsell_declined,unknown,2026-12-09,live,,"nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",yes
+meweblink.com,meweblink.com,directory,https://meweblink.com/submit/,free_path_used_paid_upsell_declined,unknown,2026-12-16,live,,"nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",yes
 prkatalog.info,prkatalog.info,directory,https://prkatalog.info/submit-site,free_path_used_paid_upsell_declined,unknown,2026-12-02,live,,,live listing not public or rel not measured,yes
+realrank.lol,realrank.lol,directory,https://www.realrank.lol/submit,free_path_used,no_account,2026-12-22,live,,"noopener nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
 targetlink.biz,targetlink.biz,directory,https://www.targetlink.biz/submit.php,free_path_used,unknown,2026-11-04,live,,,live listing not public or rel not measured,yes
 videotizer.com,videotizer.com,directory,https://videotizer.com/add_listing/,free_path_used,unknown,2026-11-17,live,,,public listing verified; listing URL omitted because it contains a product path; rel not measured,yes
 viralgo.lol,viralgo.lol,directory,https://www.viralgo.lol/submit,free_path_used_paid_upsell_declined,unknown,2026-12-08,live,,,live listing not public or rel not measured,no
 webapps.directory,webapps.directory,directory,https://webapps.directory/submit,free_path_used,unknown,2026-11-17,live,,,live listing not public or rel not measured,yes
 websitehunt.co,websitehunt.co,directory,https://www.websitehunt.co/websites/submit/create,free_path_used,unknown,2026-12-04,live,,,live listing not public or rel not measured,no
 worktoolmap.com,worktoolmap.com,directory,https://worktoolmap.com/submit,free_path_used,unknown,2026-11-07,live,,,live listing not public or rel not measured,yes
-yesaas.com,yesaas.com,directory,,free_path_used,unknown,2026-12-15,live,,,live listing not public or rel not measured,no
+yesaas.com,yesaas.com,directory,https://yesaas.com/submit,free_path_used,no_account,2026-12-18,live,,"noopener (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
 zearches.com,zearches.com,directory,,free_path_used_paid_upsell_declined,no_account,2026-12-15,live,,"nofollow (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",yes
-zivkovic.xyz,zivkovic.xyz,directory,,free_path_used,unknown,2026-12-15,live,,"noopener (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
+zivkovic.xyz,zivkovic.xyz,directory,https://zivkovic.xyz/add.php,free_path_used,no_account,2026-12-18,live,,"noopener (listing-specific, not a platform-wide claim)","rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",no
 247webdirectory.com,247webdirectory.com,directory,https://www.247webdirectory.com/submit,free_path_used_paid_upsell_declined,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",yes
 9sites.net,9sites.net,directory,https://www.9sites.net/addurl.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
-activesearchresults.com,Active Search Results,directory,https://www.activesearchresults.com/addwebsite.php,free_path_used,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+ababtools.com,ababtools.com,directory,,free_path_used,no_account,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+activesearchresults.com,activesearchresults.com,directory,https://www.activesearchresults.com/addwebsite.php,free_path_used,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
 addirectory.org,addirectory.org,directory,https://www.addirectory.org/submit.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 admyurl.com,admyurl.com,directory,https://www.admyurl.com/addurl.php,free_path_used,unknown,2026-12-03,submitted,,,"pending review; no public listing, rel not measured",yes
-advanced-innovation.io,Advanced Innovation,directory,,free_path_used,unknown,2026-10-27,submitted,,,"pending review; no public listing, rel not measured",yes
+advanced-innovation.io,advanced-innovation.io,directory,,free_path_used,unknown,2026-10-27,submitted,,,"pending review; no public listing, rel not measured",yes
 advancedseodirectory.com,advancedseodirectory.com,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 afunnydir.com,afunnydir.com,directory,https://afunnydir.com/submit.php,free_path_used,unknown,2026-12-04,submitted,,,"pending review; no public listing, rel not measured",yes
+ai-appreview.com,ai-appreview.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+ai-bot.cn,ai-bot.cn,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 ai-tool.ai,ai-tool.ai,directory,https://ai-tool.ai/submit-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+ai.dreamthere.cn,ai.dreamthere.cn,directory,https://ai.dreamthere.cn/site/submit,free_path_used,no_account,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
 aiappdrop.com,aiappdrop.com,directory,https://aiappdrop.com/submit/,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+aibloggenerators.com,aibloggenerators.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 aibookmarks.net,aibookmarks.net,directory,https://aibookmarks.net/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 aicompare.to,aicompare.to,directory,https://aicompare.to/submit,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",yes
 aigearbase.com,aigearbase.com,directory,https://aigearbase.com/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
-aigenerator.tools,aigenerator.tools,directory,https://aigenerator.tools/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+aigenerator.tools,aigenerator.tools,directory,https://aigenerator.tools/submit,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",yes
 aiinfinity-meetpatel.notion.site,aiinfinity-meetpatel.notion.site,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
-aisaasradar.com,aisaasradar.com,directory,https://aisaasradar.com/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+aimarketly.com,aimarketly.com,directory,https://www.aimarketly.com/submit,free_path_used_paid_upsell_declined,no_account,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",yes
+aisaasradar.com,aisaasradar.com,directory,https://aisaasradar.com/submit,free_path_used_paid_upsell_declined,unknown,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",yes
 aisuggests.ai,aisuggests.ai,directory,https://aisuggests.ai/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 aisuperpower.cc,aisuperpower.cc,directory,https://aisuperpower.cc/submit,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
-aitoolboard.com,AI Tool Board,directory,https://aitoolboard.com/submit-ai-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+aitoolbee.com,aitoolbee.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+aitoolboard.com,aitoolboard.com,directory,https://aitoolboard.com/submit-ai-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+aitoolfor.org,aitoolfor.org,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 aitoolindex.io,aitoolindex.io,directory,https://aitoolindex.io/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+aitoolpodium.com,aitoolpodium.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 aitools.sh,aitools.sh,directory,https://aitools.sh/submit-a-tool/,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 aitoolsbarn.com,aitoolsbarn.com,directory,https://www.aitoolsbarn.com/submit-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
-aitoolsdirectory.com,AI tools directory,directory,https://aitoolsdirectory.com/submit-tool,free_path_used_paid_upsell_declined,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
+aitoolsclub.com,aitoolsclub.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+aitoolsdirectory.com,aitoolsdirectory.com,directory,https://aitoolsdirectory.com/submit-tool,free_path_used_paid_upsell_declined,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
+aitoolsdirectory.site,aitoolsdirectory.site,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 aitoolshotlist.com,aitoolshotlist.com,directory,https://aitoolshotlist.com/submit-a-tool/`,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
 aitoolslist.io,aitoolslist.io,directory,https://aitoolslist.io/submit-ai-tool/,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
 aitoolsmagic.com,aitoolsmagic.com,directory,https://aitoolsmagic.com/submit-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 aitoolsmarketer.com,aitoolsmarketer.com,directory,https://aitoolsmarketer.com/submit/fast-track/?ref=ATM-ZU733E,free_path_used_paid_upsell_declined,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
-aitoolsup.com,AI Tools Up,directory,https://aitoolsup.com/submit-tool/,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",yes
+aitoolsup.com,aitoolsup.com,directory,https://aitoolsup.com/submit-tool/,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",yes
 aitoolsxplorer.in,aitoolsxplorer.in,directory,https://www.aitoolsxplorer.in/submit-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 aitophub.com,aitophub.com,directory,,free_path_used,unknown,2026-12-02,submitted,,,"pending review; no public listing, rel not measured",no
 aitrally.com,aitrally.com,directory,https://aitrally.com/submit/,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 aixplore.in,aixplore.in,directory,https://aixplore.in/submit_tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 alivelink.org,alivelink.org,directory,https://www.alivelink.org/submit.php,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
 alivelinks.org,alivelinks.org,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
-alternatives.tools,alternatives.tools,directory,https://alternatives.tools/submit,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+alternatives.tools,alternatives.tools,directory,https://alternatives.tools/submit,free_path_used,unknown,2026-12-17,submitted,,,"pending review; no public listing, rel not measured",yes
 anoox.com,anoox.com,directory,https://anoox.com/add_for_indexing_free`,free_path_used,email_confirmation_required,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
-apprater.net,AppRater,directory,https://apprater.net/add,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+appdirectory.org,appdirectory.org,directory,,free_path_used,unknown,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",yes
+appinquirer.com,appinquirer.com,directory,https://appinquirer.com/submit,free_path_used,no_account,2026-12-16,submitted,,,"pending review; no public listing, rel not measured",no
+appliedai.tools,appliedai.tools,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+apprater.net,apprater.net,directory,https://apprater.net/add,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 ask-directory.com,ask-directory.com,directory,https://www.ask-directory.com/submit.php,free_path_used,unknown,2026-12-03,submitted,,,"pending review; no public listing, rel not measured",yes
-aweblist.org,aweblist.org,directory,https://aweblist.org/submit,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+aweblist.org,aweblist.org,directory,https://aweblist.org/submit,free_path_used_paid_upsell_declined,unknown,2026-12-16,submitted,,,"pending review; no public listing, rel not measured",yes
 best-ai-tools.org,best-ai-tools.org,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
+bestwebdesigntools.com,bestwebdesigntools.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 blackandbluedirectory.com,blackandbluedirectory.com,directory,https://www.blackandbluedirectory.com/submit.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 botai.uno,botai.uno,directory,https://botai.uno/submit/,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 briefia.fr,briefia.fr,directory,,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 brownedgedirectory.com,brownedgedirectory.com,directory,https://www.brownedgedirectory.com/submit.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 catchaiinfo.com,catchaiinfo.com,directory,https://catchaiinfo.com/submit-a-tool/,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
-cipinet.com,Cipinet,directory,https://www.cipinet.com/suggest.php,free_path_used_paid_upsell_declined,email_confirmation_required,2026-12-03,submitted,,,"pending review; no public listing, rel not measured",yes
+cipinet.com,cipinet.com,directory,https://www.cipinet.com/suggest.php,free_path_used_paid_upsell_declined,email_confirmation_required,2026-12-03,submitted,,,"pending review; no public listing, rel not measured",yes
 content-and-marketing.com,content-and-marketing.com,directory,https://www.content-and-marketing.com/submit-a-tool/,free_path_used_paid_upsell_declined,unknown,2026-11-24,submitted,,,"pending review; no public listing, rel not measured",no
-creatortoolly.com,creatortoolly.com,directory,https://creatortoolly.com/submit-tool/,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+conversiongems.com,conversiongems.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+creatordir-tools.vercel.app,creatordir-tools.vercel.app,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+creatortoolly.com,creatortoolly.com,directory,https://creatortoolly.com/submit-tool/,free_path_used,no_account,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",yes
 curatahub.com,curatahub.com,directory,https://curatahub.com/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+dailydle.games,dailydle.games,directory,https://dailydle.games/submit/,free_path_used,unknown,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",no
 daytoday.ai,daytoday.ai,directory,https://daytoday.ai/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+deekoyaai.in,deekoyaai.in,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 delv.tools,delv.tools,directory,https://delv.tools/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 digitalhelp.uno,digitalhelp.uno,directory,https://digitalhelp.uno/submit-tool/,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 dir.im,dir.im,directory,https://dir.im/submit/,free_path_used,unknown,2026-12-04,submitted,,,"pending review; no public listing, rel not measured",yes
@@ -96,96 +117,152 @@ directory-free.com,directory-free.com,directory,https://www.directory-free.com/s
 directory.ldmstudio.com,directory.ldmstudio.com,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 directory6.org,directory6.org,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 directorycritic.info,directorycritic.info,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
-dizila.com,dizila.com,directory,https://dizila.com/submit?c=39&LINK_TYPE=1,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+dizila.com,dizila.com,directory,https://dizila.com/submit?c=39&LINK_TYPE=1,free_path_used_paid_upsell_declined,unknown,2026-12-16,submitted,,,"pending review; no public listing, rel not measured",yes
 ecobluedirectory.com,ecobluedirectory.com,directory,https://ecobluedirectory.com/submit.php,free_path_used,unknown,2026-10-29,submitted,,,"pending review; no public listing, rel not measured",yes
+eltacrew.com,eltacrew.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 entireweb.com,entireweb.com,directory,https://www.entireweb.com/free_submission/,free_path_used_paid_upsell_declined,email_confirmation_required,2026-11-24,submitted,,,"pending review; no public listing, rel not measured",yes
-epictools.dev,epictools.dev,directory,,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",no
+epictools.dev,epictools.dev,directory,https://epictools.dev/submit,free_path_used,no_account,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
 excitedirectory.com,excitedirectory.com,directory,https://excitedirectory.com/submit.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 expansiondirectory.com,expansiondirectory.com,directory,https://expansiondirectory.com/submit.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 fat64.net,fat64.net,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
+findtools.ai,findtools.ai,directory,https://findtools.ai/submit/,free_path_used,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+findtoolz.com,findtoolz.com,directory,https://findtoolz.com/submit-tool/,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",yes
 finwallethub.com,finwallethub.com,directory,,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",no
 fire-directory.com,fire-directory.com,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 forwardfuture.com,forwardfuture.com,directory,https://forwardfuture.com/tools/submit,free_path_used,no_account,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
+freelearninggame.com,freelearninggame.com,directory,,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",no
+freenosignup.com,freenosignup.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 fruity-directory.com,fruity-directory.com,directory,https://fruity-directory.com/submit.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
-futuretools.io,Future Tools,directory,https://futuretools.io/submit-a-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+futureaitoolbox.com,futureaitoolbox.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+futuretools.io,futuretools.io,directory,https://futuretools.io/submit-a-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 gainweb.org,gainweb.org,directory,https://gainweb.org/submit.php,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+gamehub.ignlab.net,gamehub.ignlab.net,directory,,free_path_used,no_account,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",no
 gateonai.com,gateonai.com,directory,https://www.gateonai.com/submit-tool,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
 get-seen.live,get-seen.live,directory,,free_path_used,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",no
 gooddesign.tools,gooddesign.tools,directory,,free_path_used,unknown,2026-11-25,submitted,,,"pending review; no public listing, rel not measured",no
 greenydirectory.com,greenydirectory.com,directory,https://www.greenydirectory.com/submit.php,free_path_used,unknown,2026-12-04,submitted,,,"pending review; no public listing, rel not measured",yes
 groovy-directory.com,groovy-directory.com,directory,https://www.groovy-directory.com/submit.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
+hau.xyz,hau.xyz,directory,https://hau.xyz/submit,free_path_used,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+hawkstartup.com,hawkstartup.com,directory,,free_path_used,no_account,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 hhlink.com,hhlink.com,directory,,free_path_used,unknown,2026-11-20,submitted,,,"pending review; no public listing, rel not measured",no
 idahoindex.com,idahoindex.com,directory,https://www.idahoindex.com/submit.php,free_path_used_paid_upsell_declined,email_confirmation_required,2026-12-01,submitted,,,"pending review; no public listing, rel not measured",yes
+indiehacker.tools,indiehacker.tools,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 info-listings.com,info-listings.com,directory,,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 informationcrawler.com,informationcrawler.com,directory,https://www.informationcrawler.com/submit.php,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+intelligencefor.me,intelligencefor.me,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 intelligenttools.co,intelligenttools.co,directory,https://intelligenttools.co/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
-jeetro.com,jeetro.com,directory,https://jeetro.com/submit-tool.php,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+jeetro.com,jeetro.com,directory,https://jeetro.com/submit-tool.php,free_path_used,unknown,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",yes
 justdirectory.org,justdirectory.org,directory,https://www.justdirectory.org/submit.php,free_path_used,unknown,2026-10-29,submitted,,,"pending review; no public listing, rel not measured",yes
-launchfree.io,LaunchFree,directory,https://launchfree.io/submit.html,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
-launchingnext.com,Launching Next,directory,https://www.launchingnext.com/submit/,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+justpickai.com,justpickai.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+keeltools.com,keeltools.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+kis.tools,kis.tools,directory,https://kis.tools/submit,free_path_used,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+launchfree.io,launchfree.io,directory,https://launchfree.io/submit.html,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+launchingnext.com,launchingnext.com,directory,https://www.launchingnext.com/submit/,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
 launchpedia.co,launchpedia.co,directory,,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",no
-linkdirectorylistings.org,linkdirectorylistings.org,directory,https://linkdirectorylistings.org/submit-site/,free_path_used_paid_upsell_declined,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+launchrounds.com,launchrounds.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+lbbai.com,lbbai.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+learningonlineblog.com,learningonlineblog.com,directory,,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",no
+linkdirectorylistings.org,linkdirectorylistings.org,directory,https://linkdirectorylistings.org/submit-site/,free_path_used_paid_upsell_declined,unknown,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",yes
+linkwith.us,linkwith.us,directory,https://linkwith.us/submit-website,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",yes
 listedai.co,listedai.co,directory,https://www.listedai.co/submit,free_path_used,email_confirmation_required,2026-11-18,submitted,,,"pending review; no public listing, rel not measured",yes
+liteworker.ai,liteworker.ai,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 llmstxt.site,llmstxt.site,directory,https://llmstxt.site/submit,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+luckyai.org,luckyai.org,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 makerhunt.io,makerhunt.io,directory,,free_path_used,unknown,2026-11-19,submitted,,,"pending review; no public listing, rel not measured",no
+minimal.gallery,minimal.gallery,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+musicianstack.com,musicianstack.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 my9ai.com,my9ai.com,directory,https://my9ai.com/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 myaiexp.com,myaiexp.com,directory,https://www.myaiexp.com/en/submit,free_path_used,no_account,2026-12-02,submitted,,,"pending review; no public listing, rel not measured",no
 navtools.ai,navtools.ai,directory,,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
-neuronfeed.com,neuronfeed.com,directory,https://neuronfeed.com/submit/startup,free_path_used,no_account,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
-nextgentools.me,Next Gen Tools,directory,https://nextgentools.me/submit-your-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
-nologin.tools,NoLogin Tools,directory,https://nologin.tools/submit,free_path_used_paid_upsell_declined,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+neuronfeed.com,neuronfeed.com,directory,https://neuronfeed.com/submit/startup,free_path_used,no_account,2026-12-17,submitted,,,"pending review; no public listing, rel not measured",no
+nextgentools.me,nextgentools.me,directory,https://nextgentools.me/submit-your-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+nextpedia.io,nextpedia.io,directory,https://nextpedia.io/submit-tool/,free_path_used,no_account,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",yes
+noisedh.cn,noisedh.cn,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+nologin.tools,nologin.tools,directory,https://nologin.tools/submit,free_path_used_paid_upsell_declined,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
 omnitools.ai,omnitools.ai,directory,https://omnitools.ai/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
-once.tools,once.tools,directory,https://once.tools/submit,free_path_used,no_account,2026-12-03,submitted,,,"pending review; no public listing, rel not measured",no
+once.tools,once.tools,directory,https://once.tools/submit,free_path_used,no_account,2026-12-17,submitted,,,"pending review; no public listing, rel not measured",no
+onemillionscreenshots.com,onemillionscreenshots.com,directory,https://onemillionscreenshots.com/add,free_path_used,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
 openaitoolshub.org,openaitoolshub.org,directory,https://www.openaitoolshub.org/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 orbitlist.io,orbitlist.io,directory,,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",no
-peerpush.com,peerpush.com,launch,,free_path_used_paid_upsell_declined,unknown,2026-10-29,submitted,,,"pending review; no public listing, rel not measured",yes
-prolinkdirectory.com,prolinkdirectory.com,directory,https://www.prolinkdirectory.com/submit.php,free_path_used_paid_upsell_declined,unknown,2026-12-03,submitted,,,"pending review; no public listing, rel not measured",yes
-promoteproject.com,PromoteProject,directory,,free_path_used_paid_upsell_declined,account_or_login,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
+pandaprompts.com,pandaprompts.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+peerpush.com,peerpush.com,launch,,free_path_used_paid_upsell_declined,unknown,2026-12-16,submitted,,,"pending review; no public listing, rel not measured",yes
+powerfulwebsites.io,powerfulwebsites.io,directory,,free_path_used_paid_upsell_declined,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+prolinkdirectory.com,prolinkdirectory.com,directory,https://www.prolinkdirectory.com/submit.php,free_path_used_paid_upsell_declined,unknown,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",yes
+promoteproject.com,promoteproject.com,directory,,free_path_used_paid_upsell_declined,account_or_login,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
+prompthive.pages.dev,prompthive.pages.dev,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+pz-ai.com,pz-ai.com,directory,https://pz-ai.com/submit,free_path_used,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+qidiandaohang.com,qidiandaohang.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 quicklinks.net,quicklinks.net,directory,https://www.quicklinks.net/submit.php,free_path_used,unknown,2026-10-29,submitted,,,"pending review; no public listing, rel not measured",yes
+qwenai.site,qwenai.site,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 reddit-directory.com,reddit-directory.com,directory,https://reddit-directory.com/submit.php,free_path_used,unknown,2026-10-29,submitted,,,"pending review; no public listing, rel not measured",yes
 reviewai.net,reviewai.net,directory,https://reviewai.net/submit/,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 revolutionarystartups.com,revolutionarystartups.com,directory,,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",no
 royallinkup.com,royallinkup.com,directory,https://royallinkup.com/submit,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 saasolution.io,saasolution.io,directory,https://saasolution.io/submit/,free_path_used,no_account,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
 searchdomainhere.com,searchdomainhere.com,directory,https://searchdomainhere.com/submit.php,free_path_used,unknown,2026-10-29,submitted,,,"pending review; no public listing, rel not measured",yes
-sites-plus.com,Site-Plus,directory,https://www.sites-plus.com/submit,free_path_used_paid_upsell_declined,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
-somuch.com,SoMuch,directory,https://somuch.com/submit-links,free_path_used_paid_upsell_declined,unknown,2026-12-02,submitted,,,"pending review; no public listing, rel not measured",yes
+seekme.ai,seekme.ai,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+sites-plus.com,sites-plus.com,directory,https://www.sites-plus.com/submit,free_path_used_paid_upsell_declined,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+sitesondisplay.com,sitesondisplay.com,directory,,free_path_used_paid_upsell_declined,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",yes
+somuch.com,somuch.com,directory,https://somuch.com/submit-links,free_path_used_paid_upsell_declined,unknown,2026-12-02,submitted,,,"pending review; no public listing, rel not measured",yes
+starbelo.com,starbelo.com,directory,https://starbelo.com/submit,free_path_used,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+startup88.com,startup88.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 startupalternatives.com,startupalternatives.com,directory,,free_path_used,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
-startupbuffer.com,Startup Buffer,directory,https://startupbuffer.com/site/submit,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
-startupstash.com,Startup Stash,launch,,free_path_used,unknown,2026-10-27,submitted,,,"pending review; no public listing, rel not measured",yes
+startupbuffer.com,startupbuffer.com,directory,https://startupbuffer.com/site/submit,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+startupstash.com,startupstash.com,launch,,free_path_used,unknown,2026-10-27,submitted,,,"pending review; no public listing, rel not measured",yes
 stckfndr.com,stckfndr.com,directory,https://stckfndr.com/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
-submissionwebdirectory.com,Submission Web Directory,directory,https://www.submissionwebdirectory.com/submit.php,free_path_used_paid_upsell_declined,unknown,2026-12-02,submitted,,,"pending review; no public listing, rel not measured",yes
+studio.useai.in,studio.useai.in,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+submissionwebdirectory.com,submissionwebdirectory.com,directory,https://www.submissionwebdirectory.com/submit.php,free_path_used_paid_upsell_declined,unknown,2026-12-02,submitted,,,"pending review; no public listing, rel not measured",yes
 submit.biz,submit.biz,directory,https://www.submit.biz/submit_url.php,free_path_used_paid_upsell_declined,unknown,2026-12-01,submitted,,,"pending review; no public listing, rel not measured",yes
-submitstartup.io,submitstartup.io,directory,,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",no
-superaitools.io,SuperAITools,directory,https://www.superaitools.io/submit-a-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+submitstartup.io,submitstartup.io,directory,https://submitstartup.io/submit,free_path_used_paid_upsell_declined,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+submityouraitool.com,submityouraitool.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+superaitools.io,superaitools.io,directory,https://www.superaitools.io/submit-a-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 tagshub.com,tagshub.com,directory,https://www.tagshub.com/submit.php,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
-techpluto.com,TechPluto,directory,https://www.techpluto.com/submit-startup,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
-thefreetoolsdirectory.com,thefreetoolsdirectory.com,directory,https://thefreetoolsdirectory.com/submit,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
-thelinkssys.com,thelinkssys.com,directory,https://thelinkssys.com/submit,free_path_used,email_confirmation_required,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+techpluto.com,techpluto.com,directory,https://www.techpluto.com/submit-startup,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
+techreel.in,techreel.in,directory,https://techreel.in/submit-tool/,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",yes
+thefreetoolsdirectory.com,thefreetoolsdirectory.com,directory,https://thefreetoolsdirectory.com/submit,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",yes
+thelinkssys.com,thelinkssys.com,directory,https://thelinkssys.com/submit,free_path_used,email_confirmation_required,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",yes
 thenextai.com,thenextai.com,directory,https://www.thenextai.com/submit-ai-tool/,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
 therankbench.com,therankbench.com,directory,,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
-thetoolbus.ai,thetoolbus.ai,directory,https://www.thetoolbus.ai/ai-tools/submit,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",yes
-tinylaunch.com,TinyLaunch,launch,,free_path_used,account_or_login,2026-10-27,submitted,,,"pending review; no public listing, rel not measured",yes
+thetoolbus.ai,thetoolbus.ai,directory,https://www.thetoolbus.ai/ai-tools/submit,free_path_used,unknown,2026-12-17,submitted,,,"pending review; no public listing, rel not measured",yes
+thetooldirectory.com,thetooldirectory.com,directory,https://thetooldirectory.com/submit-a-tool/,free_path_used_paid_upsell_declined,no_account,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+tinylaunch.com,tinylaunch.com,launch,,free_path_used,account_or_login,2026-10-27,submitted,,,"pending review; no public listing, rel not measured",yes
 tipseason.com,tipseason.com,directory,https://www.tipseason.com/ai-tools/submit-free`,free_path_used_paid_upsell_declined,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
+toolany.com,toolany.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 toolbird.com,toolbird.com,directory,https://toolbird.com/submit,free_path_used,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
-toolhunt.net,ToolHunt,directory,https://toolhunt.net/submit/,free_path_used,no_account,2026-11-18,submitted,,,"pending review; no public listing, rel not measured",yes
+toolhunt.net,toolhunt.net,directory,https://toolhunt.net/submit/,free_path_used,no_account,2026-11-18,submitted,,,"pending review; no public listing, rel not measured",yes
+tooliq.ai,tooliq.ai,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+toollions.com,toollions.com,directory,,free_path_used,unknown,2026-12-16,submitted,,,"pending review; no public listing, rel not measured",yes
+toolomio.de,toolomio.de,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 toolpilot.tools,toolpilot.tools,directory,https://toolpilot.tools/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 toolpromote.com,toolpromote.com,directory,https://toolpromote.com/submit,free_path_used_paid_upsell_declined,unknown,2026-11-05,submitted,,,"pending review; no public listing, rel not measured",yes
-tools-ai.online,Tools AI Online,directory,https://www.tools-ai.online/submit-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+tools-ai.online,tools-ai.online,directory,https://www.tools-ai.online/submit-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+tools-hub.sweetai.work,tools-hub.sweetai.work,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 tools.landin.page,tools.landin.page,directory,,free_path_used_paid_upsell_declined,email_confirmation_required,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",no
 tools.zalize.com,tools.zalize.com,directory,https://tools.zalize.com/submit,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 toolscase.com,toolscase.com,directory,,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",no
-toolsmap.com,toolsmap.com,directory,https://www.toolsmap.com/submit/`,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
-toolverity.com,toolverity.com,directory,https://toolverity.com/submit,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+toolsground.io,toolsground.io,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+toolsmap.com,toolsmap.com,directory,https://www.toolsmap.com/submit/,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
+toolspotter.co,toolspotter.co,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+toolverity.com,toolverity.com,directory,https://toolverity.com/submit,free_path_used_paid_upsell_declined,unknown,2026-12-18,submitted,,,"pending review; no public listing, rel not measured",yes
 toolverto.com,toolverto.com,directory,https://toolverto.com/en/submit-tool,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
+toools.design,toools.design,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 topsimilarsites.com,topsimilarsites.com,directory,https://topsimilarsites.com/add`,free_path_used,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
 totool.cc,totool.cc,directory,,free_path_used,account_or_login,2026-11-12,submitted,,,"pending review; no public listing, rel not measured",yes
 trafficdirectory.org,trafficdirectory.org,directory,https://www.trafficdirectory.org/submit.php,free_path_used,unknown,2026-12-03,submitted,,,"pending review; no public listing, rel not measured",yes
+trendaitools.com,trendaitools.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+trueaitools.com,trueaitools.com,directory,https://trueaitools.com/submit,free_path_used,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+tryslicemedia.com,tryslicemedia.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+tuvavo.com,tuvavo.com,directory,https://tuvavo.com/submit-tool,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",yes
 usalistingdirectory.com,usalistingdirectory.com,directory,https://www.usalistingdirectory.com/submit.php,free_path_used_paid_upsell_declined,unknown,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
+useaiforx.com,useaiforx.com,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
+vanetools.com,vanetools.com,directory,https://vanetools.com/submit/success?submission=32ccdf76-3766-4f9b-970b-724b0ba17ecb,free_path_used,unknown,2026-12-22,submitted,,,"pending review; no public listing, rel not measured",no
+vaultlearninggames.org,vaultlearninggames.org,directory,,free_path_used,unknown,2026-12-15,submitted,,,"pending review; no public listing, rel not measured",no
 vaultrai.com,vaultrai.com,directory,https://vaultrai.com/submit-tool/,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 viesearch.com,viesearch.com,directory,https://viesearch.com/submit,free_path_used,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
 waildworld.com,waildworld.com,directory,,free_path_used,unknown,2026-11-10,submitted,,,"pending review; no public listing, rel not measured",yes
 weblist.dev,weblist.dev,directory,https://weblist.dev/submit/,free_path_used,no_account,2026-12-08,submitted,,,"pending review; no public listing, rel not measured",yes
 websiterating.com,websiterating.com,directory,,free_path_used_paid_upsell_declined,unknown,2026-10-28,submitted,,,"pending review; no public listing, rel not measured",yes
+wechalet.cn,wechalet.cn,directory,,free_path_used,unknown,2026-12-23,submitted,,,"pending review; no public listing, rel not measured",no
 whatsthebigdata.com,whatsthebigdata.com,directory,https://whatsthebigdata.com/submit-new-ai-tool/`,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",no
 yaatd.com,yaatd.com,directory,https://yaatd.com/submit/,free_path_used,unknown,2026-12-09,submitted,,,"pending review; no public listing, rel not measured",yes
+zwdh.com,zwdh.com,directory,,free_path_used,unknown,2026-12-17,submitted,,,"pending review; no public listing, rel not measured",no
