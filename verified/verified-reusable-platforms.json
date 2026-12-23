@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23 12:09 Asia/Shanghai",
+  "generated_at": "2026-12-23 16:44 Asia/Shanghai",
   "description": "Reusable third-party submit platforms (directories, launch, search, profile) with successful free-submission evidence. This is the recommended file for the public GitHub repo.",
   "counts": {
-    "verified_reusable_platforms": 250,
+    "verified_reusable_platforms": 267,
     "live": 42,
-    "submitted_pending": 208,
-    "already_in_repo": 156,
-    "net_new_vs_repo": 94
+    "submitted_pending": 225,
+    "already_in_repo": 0,
+    "net_new_vs_repo": 267
   },
   "platforms": [
     {
@@ -21,7 +21,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "agentlaunch.tools",
@@ -49,7 +49,7 @@
       "public_evidence_url": "",
       "measured_rel": "noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used; public listing URL omitted because it contains a product path",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aiagentsinfo.com",
@@ -77,7 +77,7 @@
       "public_evidence_url": "",
       "measured_rel": "noopener noreferrer nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "ainavdir.com",
@@ -91,7 +91,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aisearcher.net",
@@ -119,7 +119,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolscapital.com",
@@ -133,7 +133,7 @@
       "public_evidence_url": "",
       "measured_rel": "noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolsfree.today",
@@ -147,7 +147,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "azn8.com",
@@ -175,7 +175,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "botpages.net",
@@ -203,7 +203,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "chipjourney.com",
@@ -217,11 +217,11 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "dev.to",
-      "platform_name": "Dev.to",
+      "platform_name": "dev.to",
       "category": "profile",
       "submit_entry_url": "",
       "fee": "free_path_used",
@@ -231,7 +231,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "develif.com",
@@ -249,7 +249,7 @@
     },
     {
       "platform_host": "exactseek.com",
-      "platform_name": "Exact Seek",
+      "platform_name": "exactseek.com",
       "category": "directory",
       "submit_entry_url": "",
       "fee": "free_path_used",
@@ -259,7 +259,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "exampledir.com",
@@ -273,7 +273,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "freestartuplisting.org",
@@ -301,7 +301,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "getprojectradar.com",
@@ -343,7 +343,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "huludirectory.com",
@@ -357,11 +357,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "huntscreens.com",
-      "platform_name": "HuntScreens",
+      "platform_name": "huntscreens.com",
       "category": "directory",
       "submit_entry_url": "https://huntscreens.com/submit/success?free=true&submission_id=0c93ea02-cfc9-4a69-ace0-abdde1c135f8",
       "fee": "free_path_used",
@@ -371,7 +371,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "jayde.com",
@@ -385,7 +385,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow noopener (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used; public listing URL omitted because it contains a product path",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "junkstartups.com",
@@ -399,7 +399,7 @@
       "public_evidence_url": "",
       "measured_rel": "noopener noreferrer (no nofollow; listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "launch.globaltoolsbox.online",
@@ -427,7 +427,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "meweblink.com",
@@ -441,7 +441,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "prkatalog.info",
@@ -455,7 +455,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "realrank.lol",
@@ -483,7 +483,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "videotizer.com",
@@ -497,7 +497,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "public listing verified; listing URL omitted because it contains a product path; rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "viralgo.lol",
@@ -525,7 +525,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "websitehunt.co",
@@ -553,7 +553,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "live listing not public or rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "yesaas.com",
@@ -581,7 +581,7 @@
       "public_evidence_url": "",
       "measured_rel": "nofollow (listing-specific, not a platform-wide claim)",
       "rel_note": "rel is listing-specific, measured on a public listing; not a platform-wide attribute; source-table DR/follow were not used",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "zivkovic.xyz",
@@ -609,7 +609,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "9sites.net",
@@ -623,7 +623,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "ababtools.com",
@@ -641,7 +641,7 @@
     },
     {
       "platform_host": "activesearchresults.com",
-      "platform_name": "Active Search Results",
+      "platform_name": "activesearchresults.com",
       "category": "directory",
       "submit_entry_url": "https://www.activesearchresults.com/addwebsite.php",
       "fee": "free_path_used",
@@ -651,7 +651,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "addirectory.org",
@@ -665,7 +665,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "admyurl.com",
@@ -679,11 +679,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "advanced-innovation.io",
-      "platform_name": "Advanced Innovation",
+      "platform_name": "advanced-innovation.io",
       "category": "directory",
       "submit_entry_url": "",
       "fee": "free_path_used",
@@ -693,7 +693,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "advancedseodirectory.com",
@@ -707,7 +707,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "afunnydir.com",
@@ -721,7 +721,21 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "ai-appreview.com",
+      "platform_name": "ai-appreview.com",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "ai-bot.cn",
@@ -749,7 +763,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "ai.dreamthere.cn",
@@ -777,7 +791,21 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "aibloggenerators.com",
+      "platform_name": "aibloggenerators.com",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aibookmarks.net",
@@ -791,7 +819,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aicompare.to",
@@ -805,7 +833,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aigearbase.com",
@@ -819,7 +847,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aigenerator.tools",
@@ -833,7 +861,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aiinfinity-meetpatel.notion.site",
@@ -847,7 +875,21 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "aimarketly.com",
+      "platform_name": "aimarketly.com",
+      "category": "directory",
+      "submit_entry_url": "https://www.aimarketly.com/submit",
+      "fee": "free_path_used_paid_upsell_declined",
+      "login_requirement": "no_account",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aisaasradar.com",
@@ -861,7 +903,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aisuggests.ai",
@@ -875,7 +917,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aisuperpower.cc",
@@ -889,11 +931,25 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "aitoolbee.com",
+      "platform_name": "aitoolbee.com",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolboard.com",
-      "platform_name": "AI Tool Board",
+      "platform_name": "aitoolboard.com",
       "category": "directory",
       "submit_entry_url": "https://aitoolboard.com/submit-ai-tool",
       "fee": "free_path_used",
@@ -903,7 +959,21 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "aitoolfor.org",
+      "platform_name": "aitoolfor.org",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolindex.io",
@@ -917,7 +987,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolpodium.com",
@@ -945,7 +1015,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolsbarn.com",
@@ -959,11 +1029,25 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "aitoolsclub.com",
+      "platform_name": "aitoolsclub.com",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolsdirectory.com",
-      "platform_name": "AI tools directory",
+      "platform_name": "aitoolsdirectory.com",
       "category": "directory",
       "submit_entry_url": "https://aitoolsdirectory.com/submit-tool",
       "fee": "free_path_used_paid_upsell_declined",
@@ -973,7 +1057,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolsdirectory.site",
@@ -1015,7 +1099,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolsmagic.com",
@@ -1029,7 +1113,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolsmarketer.com",
@@ -1047,7 +1131,7 @@
     },
     {
       "platform_host": "aitoolsup.com",
-      "platform_name": "AI Tools Up",
+      "platform_name": "aitoolsup.com",
       "category": "directory",
       "submit_entry_url": "https://aitoolsup.com/submit-tool/",
       "fee": "free_path_used",
@@ -1057,7 +1141,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitoolsxplorer.in",
@@ -1071,7 +1155,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aitophub.com",
@@ -1099,7 +1183,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aixplore.in",
@@ -1113,7 +1197,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "alivelink.org",
@@ -1127,7 +1211,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "alivelinks.org",
@@ -1141,7 +1225,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "alternatives.tools",
@@ -1155,7 +1239,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "anoox.com",
@@ -1169,7 +1253,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "appdirectory.org",
@@ -1183,7 +1267,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "appinquirer.com",
@@ -1200,8 +1284,22 @@
       "already_in_repo": "no"
     },
     {
+      "platform_host": "appliedai.tools",
+      "platform_name": "appliedai.tools",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
+    },
+    {
       "platform_host": "apprater.net",
-      "platform_name": "AppRater",
+      "platform_name": "apprater.net",
       "category": "directory",
       "submit_entry_url": "https://apprater.net/add",
       "fee": "free_path_used",
@@ -1211,7 +1309,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "ask-directory.com",
@@ -1225,7 +1323,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "aweblist.org",
@@ -1239,7 +1337,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "best-ai-tools.org",
@@ -1253,7 +1351,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "bestwebdesigntools.com",
@@ -1281,7 +1379,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "botai.uno",
@@ -1295,7 +1393,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "briefia.fr",
@@ -1309,7 +1407,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "brownedgedirectory.com",
@@ -1323,7 +1421,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "catchaiinfo.com",
@@ -1337,11 +1435,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "cipinet.com",
-      "platform_name": "Cipinet",
+      "platform_name": "cipinet.com",
       "category": "directory",
       "submit_entry_url": "https://www.cipinet.com/suggest.php",
       "fee": "free_path_used_paid_upsell_declined",
@@ -1351,7 +1449,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "content-and-marketing.com",
@@ -1407,7 +1505,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "curatahub.com",
@@ -1421,7 +1519,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "dailydle.games",
@@ -1449,7 +1547,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "deekoyaai.in",
@@ -1477,7 +1575,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "digitalhelp.uno",
@@ -1491,7 +1589,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "dir.im",
@@ -1505,7 +1603,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "directory-free.com",
@@ -1519,7 +1617,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "directory.ldmstudio.com",
@@ -1533,7 +1631,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "directory6.org",
@@ -1547,7 +1645,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "directorycritic.info",
@@ -1561,7 +1659,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "dizila.com",
@@ -1575,7 +1673,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "ecobluedirectory.com",
@@ -1589,7 +1687,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "eltacrew.com",
@@ -1617,7 +1715,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "epictools.dev",
@@ -1645,7 +1743,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "expansiondirectory.com",
@@ -1659,7 +1757,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "fat64.net",
@@ -1673,7 +1771,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "findtools.ai",
@@ -1683,6 +1781,20 @@
       "fee": "free_path_used",
       "login_requirement": "unknown",
       "verification_date": "2026-12-22",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "findtoolz.com",
+      "platform_name": "findtoolz.com",
+      "category": "directory",
+      "submit_entry_url": "https://findtoolz.com/submit-tool/",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
       "submission_status": "submitted",
       "public_evidence_url": "",
       "measured_rel": "",
@@ -1715,7 +1827,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "forwardfuture.com",
@@ -1729,7 +1841,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "freelearninggame.com",
@@ -1771,11 +1883,25 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "futureaitoolbox.com",
+      "platform_name": "futureaitoolbox.com",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "futuretools.io",
-      "platform_name": "Future Tools",
+      "platform_name": "futuretools.io",
       "category": "directory",
       "submit_entry_url": "https://futuretools.io/submit-a-tool",
       "fee": "free_path_used",
@@ -1785,7 +1911,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "gainweb.org",
@@ -1799,7 +1925,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "gamehub.ignlab.net",
@@ -1827,7 +1953,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "get-seen.live",
@@ -1869,7 +1995,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "groovy-directory.com",
@@ -1883,7 +2009,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "hau.xyz",
@@ -1939,7 +2065,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "indiehacker.tools",
@@ -1967,7 +2093,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "informationcrawler.com",
@@ -1981,7 +2107,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "intelligencefor.me",
@@ -2009,7 +2135,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "jeetro.com",
@@ -2023,7 +2149,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "justdirectory.org",
@@ -2037,7 +2163,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "justpickai.com",
@@ -2083,7 +2209,7 @@
     },
     {
       "platform_host": "launchfree.io",
-      "platform_name": "LaunchFree",
+      "platform_name": "launchfree.io",
       "category": "directory",
       "submit_entry_url": "https://launchfree.io/submit.html",
       "fee": "free_path_used",
@@ -2093,11 +2219,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "launchingnext.com",
-      "platform_name": "Launching Next",
+      "platform_name": "launchingnext.com",
       "category": "directory",
       "submit_entry_url": "https://www.launchingnext.com/submit/",
       "fee": "free_path_used_paid_upsell_declined",
@@ -2107,7 +2233,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "launchpedia.co",
@@ -2177,7 +2303,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "linkwith.us",
@@ -2191,7 +2317,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "listedai.co",
@@ -2205,7 +2331,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "liteworker.ai",
@@ -2233,7 +2359,21 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "luckyai.org",
+      "platform_name": "luckyai.org",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "makerhunt.io",
@@ -2289,7 +2429,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "myaiexp.com",
@@ -2335,7 +2475,7 @@
     },
     {
       "platform_host": "nextgentools.me",
-      "platform_name": "Next Gen Tools",
+      "platform_name": "nextgentools.me",
       "category": "directory",
       "submit_entry_url": "https://nextgentools.me/submit-your-tool",
       "fee": "free_path_used",
@@ -2345,7 +2485,21 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "nextpedia.io",
+      "platform_name": "nextpedia.io",
+      "category": "directory",
+      "submit_entry_url": "https://nextpedia.io/submit-tool/",
+      "fee": "free_path_used",
+      "login_requirement": "no_account",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "noisedh.cn",
@@ -2363,7 +2517,7 @@
     },
     {
       "platform_host": "nologin.tools",
-      "platform_name": "NoLogin Tools",
+      "platform_name": "nologin.tools",
       "category": "directory",
       "submit_entry_url": "https://nologin.tools/submit",
       "fee": "free_path_used_paid_upsell_declined",
@@ -2373,7 +2527,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "omnitools.ai",
@@ -2387,7 +2541,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "once.tools",
@@ -2429,7 +2583,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "orbitlist.io",
@@ -2439,6 +2593,20 @@
       "fee": "free_path_used_paid_upsell_declined",
       "login_requirement": "unknown",
       "verification_date": "2026-12-08",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "pandaprompts.com",
+      "platform_name": "pandaprompts.com",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
       "submission_status": "submitted",
       "public_evidence_url": "",
       "measured_rel": "",
@@ -2457,7 +2625,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "powerfulwebsites.io",
@@ -2485,11 +2653,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "promoteproject.com",
-      "platform_name": "PromoteProject",
+      "platform_name": "promoteproject.com",
       "category": "directory",
       "submit_entry_url": "",
       "fee": "free_path_used_paid_upsell_declined",
@@ -2499,7 +2667,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "prompthive.pages.dev",
@@ -2555,7 +2723,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "qwenai.site",
@@ -2583,7 +2751,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "reviewai.net",
@@ -2597,7 +2765,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "revolutionarystartups.com",
@@ -2625,7 +2793,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "saasolution.io",
@@ -2653,11 +2821,25 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "seekme.ai",
+      "platform_name": "seekme.ai",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "sites-plus.com",
-      "platform_name": "Site-Plus",
+      "platform_name": "sites-plus.com",
       "category": "directory",
       "submit_entry_url": "https://www.sites-plus.com/submit",
       "fee": "free_path_used_paid_upsell_declined",
@@ -2667,11 +2849,25 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "sitesondisplay.com",
+      "platform_name": "sitesondisplay.com",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used_paid_upsell_declined",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "somuch.com",
-      "platform_name": "SoMuch",
+      "platform_name": "somuch.com",
       "category": "directory",
       "submit_entry_url": "https://somuch.com/submit-links",
       "fee": "free_path_used_paid_upsell_declined",
@@ -2681,7 +2877,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "starbelo.com",
@@ -2723,11 +2919,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "startupbuffer.com",
-      "platform_name": "Startup Buffer",
+      "platform_name": "startupbuffer.com",
       "category": "directory",
       "submit_entry_url": "https://startupbuffer.com/site/submit",
       "fee": "free_path_used_paid_upsell_declined",
@@ -2737,11 +2933,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "startupstash.com",
-      "platform_name": "Startup Stash",
+      "platform_name": "startupstash.com",
       "category": "launch",
       "submit_entry_url": "",
       "fee": "free_path_used",
@@ -2751,7 +2947,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "stckfndr.com",
@@ -2765,7 +2961,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "studio.useai.in",
@@ -2783,7 +2979,7 @@
     },
     {
       "platform_host": "submissionwebdirectory.com",
-      "platform_name": "Submission Web Directory",
+      "platform_name": "submissionwebdirectory.com",
       "category": "directory",
       "submit_entry_url": "https://www.submissionwebdirectory.com/submit.php",
       "fee": "free_path_used_paid_upsell_declined",
@@ -2793,7 +2989,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "submit.biz",
@@ -2807,7 +3003,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "submitstartup.io",
@@ -2824,8 +3020,22 @@
       "already_in_repo": "no"
     },
     {
+      "platform_host": "submityouraitool.com",
+      "platform_name": "submityouraitool.com",
+      "category": "directory",
+      "submit_entry_url": "",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
+    },
+    {
       "platform_host": "superaitools.io",
-      "platform_name": "SuperAITools",
+      "platform_name": "superaitools.io",
       "category": "directory",
       "submit_entry_url": "https://www.superaitools.io/submit-a-tool",
       "fee": "free_path_used",
@@ -2835,7 +3045,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "tagshub.com",
@@ -2849,11 +3059,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "techpluto.com",
-      "platform_name": "TechPluto",
+      "platform_name": "techpluto.com",
       "category": "directory",
       "submit_entry_url": "https://www.techpluto.com/submit-startup",
       "fee": "free_path_used",
@@ -2863,7 +3073,21 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
+    },
+    {
+      "platform_host": "techreel.in",
+      "platform_name": "techreel.in",
+      "category": "directory",
+      "submit_entry_url": "https://techreel.in/submit-tool/",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
     },
     {
       "platform_host": "thefreetoolsdirectory.com",
@@ -2877,7 +3101,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "thelinkssys.com",
@@ -2891,7 +3115,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "thenextai.com",
@@ -2905,7 +3129,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "therankbench.com",
@@ -2919,7 +3143,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "thetoolbus.ai",
@@ -2933,7 +3157,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "thetooldirectory.com",
@@ -2951,7 +3175,7 @@
     },
     {
       "platform_host": "tinylaunch.com",
-      "platform_name": "TinyLaunch",
+      "platform_name": "tinylaunch.com",
       "category": "launch",
       "submit_entry_url": "",
       "fee": "free_path_used",
@@ -2961,7 +3185,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "tipseason.com",
@@ -3003,11 +3227,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "toolhunt.net",
-      "platform_name": "ToolHunt",
+      "platform_name": "toolhunt.net",
       "category": "directory",
       "submit_entry_url": "https://toolhunt.net/submit/",
       "fee": "free_path_used",
@@ -3017,7 +3241,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "tooliq.ai",
@@ -3045,7 +3269,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "toolomio.de",
@@ -3073,7 +3297,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "toolpromote.com",
@@ -3087,11 +3311,11 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "tools-ai.online",
-      "platform_name": "Tools AI Online",
+      "platform_name": "tools-ai.online",
       "category": "directory",
       "submit_entry_url": "https://www.tools-ai.online/submit-tool",
       "fee": "free_path_used",
@@ -3101,7 +3325,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "tools-hub.sweetai.work",
@@ -3143,7 +3367,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "toolscase.com",
@@ -3213,7 +3437,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "toolverto.com",
@@ -3227,7 +3451,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "toools.design",
@@ -3255,7 +3479,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "totool.cc",
@@ -3269,7 +3493,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "trafficdirectory.org",
@@ -3283,7 +3507,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "trendaitools.com",
@@ -3328,6 +3552,20 @@
       "already_in_repo": "no"
     },
     {
+      "platform_host": "tuvavo.com",
+      "platform_name": "tuvavo.com",
+      "category": "directory",
+      "submit_entry_url": "https://tuvavo.com/submit-tool",
+      "fee": "free_path_used",
+      "login_requirement": "unknown",
+      "verification_date": "2026-12-23",
+      "submission_status": "submitted",
+      "public_evidence_url": "",
+      "measured_rel": "",
+      "rel_note": "pending review; no public listing, rel not measured",
+      "already_in_repo": "no"
+    },
+    {
       "platform_host": "usalistingdirectory.com",
       "platform_name": "usalistingdirectory.com",
       "category": "directory",
@@ -3339,7 +3577,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "useaiforx.com",
@@ -3395,7 +3633,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "viesearch.com",
@@ -3409,7 +3647,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "waildworld.com",
@@ -3423,7 +3661,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "weblist.dev",
@@ -3437,7 +3675,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "websiterating.com",
@@ -3451,7 +3689,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "wechalet.cn",
@@ -3493,7 +3731,7 @@
       "public_evidence_url": "",
       "measured_rel": "",
       "rel_note": "pending review; no public listing, rel not measured",
-      "already_in_repo": "yes"
+      "already_in_repo": "no"
     },
     {
       "platform_host": "zwdh.com",
