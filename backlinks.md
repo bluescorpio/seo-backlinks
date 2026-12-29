@@ -836,3 +836,4 @@
 | zezeewithbooks.wordpress.com | <https://zezeewithbooks.wordpress.com/> |
 | zplatform.ai | <https://zplatform.ai/> |
 | zynflowblog.net | <https://zynflowblog.net/> |
+| RankInPublic (DR 55 · Free + Keyless Agent API `/api/agent/submit` & Remote MCP `/api/mcp`) | <https://rankinpublic.xyz/> |
